@@ -1,0 +1,6 @@
+pandas
+streamlit
+streamlit-option-menu
+Pillow
+plotly
+numpy
